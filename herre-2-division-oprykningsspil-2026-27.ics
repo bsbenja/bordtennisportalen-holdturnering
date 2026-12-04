@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sisu/MBK//Kampkalender//DA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:🏓 2. Division Oprykning
+X-WR-TIMEZONE:Europe/Copenhagen
+BEGIN:VEVENT
+UID:1-20270116T100000Z@herre-2-division-oprykningsspil-2026-27
+DTSTAMP:20261204T131944Z
+DTSTART:20270116T100000Z
+DTEND:20270116T130000Z
+SUMMARY:🏓 2. Division Oprykning på hjemmebane mod Hørning BTK 2
+DESCRIPTION:Kl. 11:00: Sisu/MBK 2 VS Hørning BTK 2\n\n--------------------\
+ nBTDK Senior: Herre 2. Division Oprykningsspil Pulje 1 16.01.2027.\n\nLink
+  til stilling i rækken:\nhttps://bordtennisportalen.dk/DBTU/HoldTurnering/
+ Stilling/#2\,42026\,15742\,4006\,4000\,\,\,\,0
+LOCATION:Sisu/MBK
+END:VEVENT
+BEGIN:VEVENT
+UID:2-20270130T100000Z@herre-2-division-oprykningsspil-2026-27
+DTSTAMP:20261204T131944Z
+DTSTART:20270130T100000Z
+DTEND:20270130T160000Z
+SUMMARY:🏓 2. Division Oprykning på udebane mod OB Bordtennis 2 + Næstved B.
+  2
+DESCRIPTION:Kl. 11:00: OB Bordtennis 2 VS Sisu/MBK 2\nKl. 11:00: Næstved B.
+  2 VS Herlev IF 2\nKl. 14:00: Sisu/MBK 2 VS Næstved B. 2\nKl. 14:00: Herle
+ v IF 2 VS OB Bordtennis 2\n\n--------------------\nBTDK Senior: Herre 2. D
+ ivision Oprykningsspil Pulje 1 30.01.2027.\n\nLink til stilling i rækken:\
+ nhttps://bordtennisportalen.dk/DBTU/HoldTurnering/Stilling/#2\,42026\,1574
+ 2\,4006\,4000\,\,\,\,0
+LOCATION:Mærk Næstved Hallen
+END:VEVENT
+BEGIN:VEVENT
+UID:3-20270320T100000Z@herre-2-division-oprykningsspil-2026-27
+DTSTAMP:20261204T131944Z
+DTSTART:20270320T100000Z
+DTEND:20270320T160000Z
+SUMMARY:🏓 2. Division Oprykning på hjemmebane mod Nexø BC 1 + Herlev IF 2
+DESCRIPTION:Kl. 11:00: Nexø BC 1 VS Sisu/MBK 2\nKl. 11:00: Hørning BTK 2 VS
+  Herlev IF 2\nKl. 14:00: Herlev IF 2 VS Sisu/MBK 2\nKl. 14:00: Hørning BTK
+  2 VS Nexø BC 1\n\n--------------------\nBTDK Senior: Herre 2. Division Op
+ rykningsspil Pulje 1 20.03.2027.\n\nLink til stilling i rækken:\nhttps://b
+ ordtennisportalen.dk/DBTU/HoldTurnering/Stilling/#2\,42026\,15742\,4006\,4
+ 000\,\,\,\,0
+LOCATION:Sisu/MBK
+END:VEVENT
+BEGIN:VEVENT
+UID:4-20270403T090000Z@herre-2-division-oprykningsspil-2026-27
+DTSTAMP:20261204T131944Z
+DTSTART:20270403T090000Z
+DTEND:20270403T150000Z
+SUMMARY:🏓 2. Division Oprykning på udebane mod CPH - Hvidovre 3 + Amager BT
+ K 2
+DESCRIPTION:Kl. 11:00: Sisu/MBK 2 VS CPH - Hvidovre 3\nKl. 11:00: Herlev IF
+  2 VS Amager BTK 2\nKl. 14:00: Sisu/MBK 2 VS Amager BTK 2\nKl. 14:00: CPH 
+ - Hvidovre 3 VS Herlev IF 2\n\n--------------------\nBTDK Senior: Herre 2.
+  Division Oprykningsspil Pulje 1 03.04.2027.\n\nLink til stilling i rækken
+ :\nhttps://bordtennisportalen.dk/DBTU/HoldTurnering/Stilling/#2\,42026\,15
+ 742\,4006\,4000\,\,\,\,0
+LOCATION:Kildegårdskolen Vest
+END:VEVENT
+END:VCALENDAR

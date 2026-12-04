@@ -5,9 +5,9 @@ source("funktioner.R")
 # under "Stilling" for den pågældende række.
 
 Kalendere_V <- tribble(
-  ~Filnavn_V,                     ~StillingURL_V,                                                                           ~Titel_V,                    ~Klub_V,     ~Hjemmebane_V, ~VarighedTimer_V,
-  "1-division-grundspil-2026-27", "https://bordtennisportalen.dk/DBTU/HoldTurnering/Stilling/#2,42026,15477,4006,4000,,,,", "🏓 1. Division Grundspil", "Sisu/MBK",  "Sisu/MBK",    3,
-  "2-division-grundspil-2026-27", "https://bordtennisportalen.dk/DBTU/HoldTurnering/Stilling/#2,42026,15478,4006,4000,,,,", "🏓 2. Division Grundspil", "Sisu/MBK",  "Sisu/MBK",    3,
+  ~Filnavn_V,                                 ~StillingURL_V,                                                                           ~Titel_V,                    ~Klub_V,     ~Hjemmebane_V, ~VarighedTimer_V,
+  "herre-1-division-nedrykningsspil-2026-27", "https://bordtennisportalen.dk/DBTU/HoldTurnering/Stilling/#2,42026,15741,4006,4000,,,,", "🏓 1. Division Nedrykning", "Sisu/MBK",  "Sisu/MBK",    3,
+  "herre-2-division-oprykningsspil-2026-27",  "https://bordtennisportalen.dk/DBTU/HoldTurnering/Stilling/#2,42026,15742,4006,4000,,,,", "🏓 2. Division Oprykning",  "Sisu/MBK",  "Sisu/MBK",    3,
 )
 
 pwalk(Kalendere_V, opdater_kalender)

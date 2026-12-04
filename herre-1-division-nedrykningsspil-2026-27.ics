@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sisu/MBK//Kampkalender//DA
+CALSCALE:GREGORIAN
+X-WR-CALNAME:🏓 1. Division Nedrykning
+X-WR-TIMEZONE:Europe/Copenhagen
+BEGIN:VEVENT
+UID:1-20270116T100000Z@herre-1-division-nedrykningsspil-2026-27
+DTSTAMP:20261204T131941Z
+DTSTART:20270116T100000Z
+DTEND:20270116T160000Z
+SUMMARY:🏓 1. Division Nedrykning på hjemmebane mod Trelleborg TTC 1 + Hille
+ rød GI 1
+DESCRIPTION:Kl. 11:00: Sisu/MBK 1 VS Trelleborg TTC 1\nKl. 11:00: B 75 2 VS
+  Hillerød GI 1\nKl. 14:00: Hillerød GI 1 VS Sisu/MBK 1\nKl. 14:00: B 75 2 
+ VS Roskilde Bordtennis\, BTK 61 2\n\n--------------------\nBTDK Senior: He
+ rre 1. Division Nedrykningsspil Herre 1. Division Nedrykningsspil 16.01.20
+ 27.\n\nLink til stilling i rækken:\nhttps://bordtennisportalen.dk/DBTU/Hol
+ dTurnering/Stilling/#2\,42026\,15741\,4006\,4000\,\,\,\,0
+LOCATION:Sisu/MBK
+END:VEVENT
+BEGIN:VEVENT
+UID:2-20270130T140000Z@herre-1-division-nedrykningsspil-2026-27
+DTSTAMP:20261204T131941Z
+DTSTART:20270130T140000Z
+DTEND:20270130T170000Z
+SUMMARY:🏓 1. Division Nedrykning på udebane mod Roskilde Bordtennis\, BTK 6
+ 1 2
+DESCRIPTION:Kl. 12:00: Hillerød GI 1 VS Roskilde Bordtennis\, BTK 61 2\nKl.
+  12:00: Trelleborg TTC 1 VS B 75 2\nKl. 15:00: Sisu/MBK 1 VS Roskilde Bord
+ tennis\, BTK 61 2\nKl. 15:00: Hillerød GI 1 VS Trelleborg TTC 1\n\n-------
+ -------------\nBTDK Senior: Herre 1. Division Nedrykningsspil Herre 1. Div
+ ision Nedrykningsspil 30.01.2027.\n\nLink til stilling i rækken:\nhttps://
+ bordtennisportalen.dk/DBTU/HoldTurnering/Stilling/#2\,42026\,15741\,4006\,
+ 4000\,\,\,\,0
+LOCATION:Idrættens Hus Roskilde\, 1. sal
+END:VEVENT
+BEGIN:VEVENT
+UID:3-20270227T100000Z@herre-1-division-nedrykningsspil-2026-27
+DTSTAMP:20261204T131941Z
+DTSTART:20270227T100000Z
+DTEND:20270227T160000Z
+SUMMARY:🏓 1. Division Nedrykning på udebane mod B 75 2 + Trelleborg TTC 1
+DESCRIPTION:Kl. 11:00: B 75 2 VS Sisu/MBK 1\nKl. 11:00: Roskilde Bordtennis
+ \, BTK 61 2 VS Trelleborg TTC 1\nKl. 14:00: Trelleborg TTC 1 VS Sisu/MBK 1
+ \nKl. 14:00: Hillerød GI 1 VS B 75 2\n\n--------------------\nBTDK Senior:
+  Herre 1. Division Nedrykningsspil Herre 1. Division Nedrykningsspil 27.02
+ .2027.\n\nLink til stilling i rækken:\nhttps://bordtennisportalen.dk/DBTU/
+ HoldTurnering/Stilling/#2\,42026\,15741\,4006\,4000\,\,\,\,0
+LOCATION:Hirtshals Idrætscenter
+END:VEVENT
+BEGIN:VEVENT
+UID:4-20270320T100000Z@herre-1-division-nedrykningsspil-2026-27
+DTSTAMP:20261204T131941Z
+DTSTART:20270320T100000Z
+DTEND:20270320T130000Z
+SUMMARY:🏓 1. Division Nedrykning på udebane mod Hillerød GI 1
+DESCRIPTION:Kl. 11:00: Sisu/MBK 1 VS Hillerød GI 1\nKl. 11:00: Roskilde Bor
+ dtennis\, BTK 61 2 VS B 75 2\nKl. 14:00: B 75 2 VS Trelleborg TTC 1\nKl. 1
+ 4:00: Roskilde Bordtennis\, BTK 61 2 VS Hillerød GI 1\n\n-----------------
+ ---\nBTDK Senior: Herre 1. Division Nedrykningsspil Herre 1. Division Nedr
+ ykningsspil 20.03.2027.\n\nLink til stilling i rækken:\nhttps://bordtennis
+ portalen.dk/DBTU/HoldTurnering/Stilling/#2\,42026\,15741\,4006\,4000\,\,\,
+ \,0
+LOCATION:Royal Stage
+END:VEVENT
+BEGIN:VEVENT
+UID:5-20270403T090000Z@herre-1-division-nedrykningsspil-2026-27
+DTSTAMP:20261204T131941Z
+DTSTART:20270403T090000Z
+DTEND:20270403T150000Z
+SUMMARY:🏓 1. Division Nedrykning på udebane mod Roskilde Bordtennis\, BTK 6
+ 1 2 + B 75 2
+DESCRIPTION:Kl. 11:00: Roskilde Bordtennis\, BTK 61 2 VS Sisu/MBK 1\nKl. 11
+ :00: Trelleborg TTC 1 VS Hillerød GI 1\nKl. 14:00: Sisu/MBK 1 VS B 75 2\nK
+ l. 14:00: Trelleborg TTC 1 VS Roskilde Bordtennis\, BTK 61 2\n\n----------
+ ----------\nBTDK Senior: Herre 1. Division Nedrykningsspil Herre 1. Divisi
+ on Nedrykningsspil 03.04.2027.\n\nLink til stilling i rækken:\nhttps://bor
+ dtennisportalen.dk/DBTU/HoldTurnering/Stilling/#2\,42026\,15741\,4006\,400
+ 0\,\,\,\,0
+LOCATION:JN Meat Academy
+END:VEVENT
+END:VCALENDAR
